@@ -40,7 +40,7 @@ hostname -I
 
 ## 4. How everything works together
 
-![Remote-Access](images/remote-access.png)
+![Remote-Access](images/mermaid-diagram.png)
 
 ## 5. Set up Ubuntu and remote access
 
@@ -244,6 +244,18 @@ Keep this terminal open while using your browser:
 - Back up shared files, the Compose file, `.env`, Nextcloud data/configuration and PostgreSQL database to a separate drive. Protect backups containing passwords.
 - Use SSH keys and strong unique passwords. Do not publicly expose database or administration ports.
 - Check running containers with `sudo docker ps` and free space with `df -h`.
+
+## Server Architecture
+
+![Server Architecture](images/architecture.png)
+
+## Docker Architecture
+
+![Docker Architecture](images/containers.png)
+
+## Remote Access
+
+![Remote Access](images/remote-access.png)
 
 Official references: [Ubuntu Server](https://documentation.ubuntu.com/server/), [Docker](https://docs.docker.com/engine/install/ubuntu/), [Tailscale](https://tailscale.com/kb/1031/install-linux), [Nextcloud](https://github.com/nextcloud/docker), [Portainer](https://docs.portainer.io/).
 

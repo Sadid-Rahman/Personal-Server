@@ -40,7 +40,7 @@ hostname -I
 
 ## 4. How everything works together
 
-![Remote-Access](images/mermaid-diagram.png)
+![Remote-Access](images/mermaid-diagram1.png)
 
 ## 5. Set up Ubuntu and remote access
 
